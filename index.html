@@ -14,9 +14,41 @@
 
     <title>Frontend Mentor | Four card feature section</title>
 
+    <link rel="preload" href="assets/fonts/poppins-v24-latin-regular.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+    <link rel="preload" href="assets/fonts/poppins-v24-latin-200.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+    <link rel="preload" href="assets/fonts/poppins-v24-latin-600.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="styles/style.css">
+
   </head>
   <body>
-
-   
+    <main>
+      <header class="header">
+        <h1 class="header__title">Reliable, efficient delivery <strong class="header__title-strong">Powered by Technology</strong></h1>
+        <p class="header__description">Our Artificial Intelligence powered tools use millions of project data points to ensure that your project is successful</p>
+      </header>
+      <ul class="cards" role="list">
+        <li class="card card--cyan">
+          <h2 class="card__title">Supervisor</h2>
+          <p class="card__description">Monitors activity to identify project roadblocks</p>
+          <img class="card__img" src="assets/images/icon-supervisor.svg" alt="" width="64" height="64">
+        </li>
+        <li class="card card--red">
+          <h2 class="card__title">Team Builder</h2>
+          <p class="card__description">Scans our talent network to create the optimal team for your project</p>
+          <img class="card__img" src="assets/images/icon-team-builder.svg" alt="" width="64" height="64">
+        </li>
+        <li class="card card--orange">
+          <h2 class="card__title">Karma</h2>
+          <p class="card__description">Regularly evaluates our talent to ensure quality</p>
+          <img class="card__img" src="assets/images/icon-karma.svg" alt="" width="64" height="64">
+        </li>
+        <li class="card card--blue">
+          <h2 class="card__title">Calculator</h2>
+          <p class="card__description">Uses data from past projects to provide better delivery estimates</p>
+          <img class="card__img" src="assets/images/icon-calculator.svg" alt="" width="64" height="64">
+        </li>
+      </ul>
+    </main>
   </body>
 </html>
